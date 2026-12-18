@@ -1,0 +1,1 @@
+Formula: [Name], [trigger: hired 14 reps], [leak: 31% demos no-show] - [fix: 90-second teardown]? No trigger? Swap in [peer result: Acme 31% to 12% in 30 days]. Example: Maya, hired 14 reps, 31% demos no-show - 90-second teardown?
